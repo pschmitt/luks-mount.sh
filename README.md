@@ -1,5 +1,7 @@
 # luks-mount.sh
 
+[![circus](https://build.brkn.lol/badge/luks-mount-sh.svg)](https://build.brkn.lol/badge/luks-mount-sh)
+
 This is a dirty-ass script to mount a luks-encrypted removable device.
 
 # Installation
